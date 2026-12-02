@@ -104,22 +104,4 @@ add_button = tk.Button(text="Add", width="28", command=save)
 add_button.place(x=113,y=340)
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 window.mainloop()
